@@ -1,0 +1,17 @@
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\bin\Debug\AplikasiPerpustakaan.exe.config
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\bin\Debug\AplikasiPerpustakaan.exe
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\bin\Debug\AplikasiPerpustakaan.pdb
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\bin\Debug\AplikasiPerpustakaan.xml
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.vbprojAssemblyReference.cache
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.Form1.resources
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.FormAnggota.resources
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.FormBuku.resources
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.FormMenuUtama.resources
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.FormPeminjaman.resources
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.FormPengembalian.resources
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.Resources.resources
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.vbproj.GenerateResource.cache
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.vbproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.exe
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.xml
+C:\Users\LENOVO\source\repos\AplikasiPerpustakaan\AplikasiPerpustakaan\obj\Debug\AplikasiPerpustakaan.pdb
